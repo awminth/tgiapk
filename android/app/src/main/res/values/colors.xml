@@ -1,0 +1,4 @@
+<resources>
+    <!-- Define your notification accent color -->
+    <color name="notification_accent_color">#FF0000</color> <!-- Replace with your desired color -->
+</resources>
